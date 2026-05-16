@@ -11,7 +11,7 @@ I enjoy building practical applications and exploring new technologies.
 
 ## 🛠 Tech Stack
 
-![My Skills](https://skillicons.dev/icons?i=js,ts,nodejs,python,mongodb,react,firebase)
+![My Skills](https://skillicons.dev/icons?i=js,ts,nodejs,python,mongodb,react,firebase,postgres)
 
 ## 📫 Contact
 - pnlestrella@gmail.com
