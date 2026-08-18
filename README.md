@@ -1,23 +1,23 @@
 # Hello World 👋
 
-Hi, I'm Patrick.
+Hi, I'm Patrick, a **Full-Stack Developer** focused on building practical web and mobile applications.
 
-I'm a full-stack developer focused on mobile and web development.  
-I enjoy building practical applications and exploring new technologies.
+## 🛠️ Current Project
 
-## 🛠️ CURRENT PROJECT(s)
-- https://www.komiq.xyz/
+* [Komiq](https://www.komiq.xyz/)
 
+## 🌐 Portfolio
 
-## 🛠 Tech Stack
+Check out my web portfolio: **[pnles.vercel.app](https://pnles.vercel.app/)**
+
+## 🛠️ Tech Stack
 
 ![My Skills](https://skillicons.dev/icons?i=js,ts,nodejs,nextjs,python,mongodb,react,firebase,postgres)
 
 ## 📫 Contact
-- pnlestrella@gmail.com
 
+* [pnlestrella@gmail.com](mailto:pnlestrella@gmail.com)
 
+![Profile Views](https://komarev.com/ghpvc/?username=pnestrella)
 
-
-![Profile view counter on GitHub](https://komarev.com/ghpvc/?username=pnestrella)
 
