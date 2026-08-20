@@ -4,7 +4,7 @@ Hi, I'm Patrick, a **Full-Stack Developer** focused on building practical web an
 
 ## 🛠️ Current Project
 
-* [Komiq](https://www.komiq.xyz/)
+* https://www.komiq.xyz/
 
 ## 🌐 Portfolio
 
